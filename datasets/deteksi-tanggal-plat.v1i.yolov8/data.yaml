@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['masa_aktif']
+
+roboflow:
+  workspace: harun-yahya
+  project: licencse-plate-detection-zaodo
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/harun-yahya/licencse-plate-detection-zaodo/dataset/1

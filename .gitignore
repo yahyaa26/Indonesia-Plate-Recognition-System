@@ -1,0 +1,10 @@
+# Abaikan folder virtual environment
+venv/
+.env
+
+uploads/
+
+__pycache__/
+*.pyc
+
+runs/

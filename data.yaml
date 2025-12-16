@@ -1,0 +1,6 @@
+train: ./datasets/Indonesian License Plate Dataset/images/train
+val: ./datasets/Indonesian License Plate Dataset/images/val
+
+nc: 1
+
+names: ["license_plate"]
