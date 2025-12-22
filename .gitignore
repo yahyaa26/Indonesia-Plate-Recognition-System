@@ -1,10 +1,12 @@
-# Abaikan folder virtual environment
 venv/
 .env
-
-uploads/
 
 __pycache__/
 *.pyc
 
 runs/
+
+uploads/
+hasil_crop/
+
+.DS_Store

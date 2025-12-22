@@ -1,14 +1,8 @@
-# Path ke root folder dataset pengenalan karakter
 path: ./datasets/Indonesian License Plate Recognition Dataset
-
-# Path untuk training dan validasi
 train: images/train
 val: images/val
-
-# Jumlah kelas (36 karakter)
 nc: 36
 
-# Nama kelas (WAJIB SESUAI URUTAN classes.names)
 names:
   [
     "0",
